@@ -9,7 +9,7 @@
   gtag('js', new Date());
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
-    if (a) { dataLayer.push({event: 'whatsapp_click', page: location.pathname}); }
+    if (a) { dataLayer.push({event: 'whatsapp_click', page: location.pathname}); gtag('event', 'conversion', {'send_to': 'AW-18575693613/ti-0CMXPz8wdEK2uyplF', 'value': 1.0, 'currency': 'USD'}); }
   }, true);
 </script>
 

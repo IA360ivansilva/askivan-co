@@ -148,6 +148,19 @@ footer a:hover{color:var(--accent)}
   .grid,.pulse{animation:none}
   .card{transition:none}
 }
+
+/* available now */
+.avail{position:relative;z-index:1;padding:8px 0 56px}
+.avail h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;font-weight:800;margin:10px 0 22px}
+.avail-kicker{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.avail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.avail-card{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line-2);border-radius:var(--radius);background:var(--surface);transition:transform .25s var(--ease),border-color .25s var(--ease)}
+.avail-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.avail-card .ico{font-size:28px;line-height:1}
+.avail-card h3{font-size:19px;font-weight:700}
+.avail-card p{color:var(--muted);font-size:15px;flex:1}
+.avail-card .go{font-weight:700;color:var(--accent);font-size:15px}
+@media (max-width:860px){.avail-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -207,6 +220,33 @@ footer a:hover{color:var(--accent)}
   </div>
 </main>
 
+<section class="avail" id="available" aria-labelledby="availH">
+  <div class="wrap">
+    <span class="avail-kicker" data-i="aKicker">Available now</span>
+    <h2 id="availH" data-i="aH2">While the course is being recorded</h2>
+    <div class="avail-grid">
+      <a class="avail-card" href="/song/" data-href-en="/song/" data-href-pt="/musica/" data-href-es="/song/">
+        <span class="ico" aria-hidden="true">🎵</span>
+        <h3 data-i="a1T">Personalized song</h3>
+        <p data-i="a1P">A song made only for someone you love: their name, your story, your memories.</p>
+        <span class="go" data-i="a1G">Listen to the demo →</span>
+      </a>
+      <a class="avail-card" href="/services/" data-href-en="/services/" data-href-pt="/clone/" data-href-es="/services/">
+        <span class="ico" aria-hidden="true">🤖</span>
+        <h3 data-i="a2T">Your AI clone</h3>
+        <p data-i="a2P">Your face and your voice recording videos for you, in English, Portuguese and Spanish.</p>
+        <span class="go" data-i="a2G">See how it works →</span>
+      </a>
+      <a class="avail-card" href="/services/" data-href-en="/services/" data-href-pt="/services/" data-href-es="/services/">
+        <span class="ico" aria-hidden="true">⚡</span>
+        <h3 data-i="a3T">AI for your business</h3>
+        <p data-i="a3P">AI agents, automation and websites that work for your business 24/7.</p>
+        <span class="go" data-i="a3G">See services →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="radar" id="radar" aria-labelledby="radarH">
   <div class="wrap">
     <div class="radar-head">
@@ -231,6 +271,17 @@ footer a:hover{color:var(--accent)}
 <script>
 const T = {
   en:{
+    aKicker:"Available now",
+    aH2:"While the course is being recorded",
+    a1T:"Personalized song",
+    a1P:"A song made only for someone you love: their name, your story, your memories.",
+    a1G:"Listen to the demo →",
+    a2T:"Your AI clone",
+    a2P:"Your face and your voice recording videos for you, in English, Portuguese and Spanish.",
+    a2G:"See how it works →",
+    a3T:"AI for your business",
+    a3P:"AI agents, automation and websites that work for your business 24/7.",
+    a3G:"See services →",
     badge:"Coming soon",
     h1:'The <span class="grad">Clone Digital</span> course is being recorded.',
     lead:"Learn to build a photorealistic digital clone of yourself (face, voice and presence) from zero, even with no experience. Join the waitlist and be the first to know when it opens.",
@@ -247,6 +298,17 @@ const T = {
     rKicker:"Opportunity radar", rH2:"The 3 digital tools worth testing this week", rSub:"Hand-picked every week. Real tools, tested before they land here. No filler, no hype.", rUpd:"Updated weekly by Hermes", rVisit:"Open tool", rWeek:"Week of"
   },
   pt:{
+    aKicker:"Já disponível",
+    aH2:"Enquanto o curso é gravado",
+    a1T:"Música personalizada",
+    a1P:"Uma música feita só pra quem você ama: o nome, a sua história, as suas memórias.",
+    a1G:"Ouvir a demonstração →",
+    a2T:"Seu clone de IA",
+    a2P:"Seu rosto e sua voz gravando vídeos por você, em português, inglês e espanhol.",
+    a2G:"Ver como funciona →",
+    a3T:"IA para o seu negócio",
+    a3P:"Agentes de IA, automações e sites que trabalham pelo seu negócio 24 horas.",
+    a3G:"Ver serviços →",
     badge:"Em breve",
     h1:'O curso <span class="grad">Clone Digital</span> está sendo gravado.',
     lead:"Aprenda a criar um clone digital realista de você (rosto, voz e presença) do zero, mesmo sem experiência. Entre na lista de espera e seja o primeiro a saber quando abrir.",
@@ -263,6 +325,17 @@ const T = {
     rKicker:"Radar de oportunidades", rH2:"As 3 ferramentas digitais que valem teste nesta semana", rSub:"Selecionadas toda semana. Ferramentas reais, testadas antes de entrar aqui. Sem enrolação, sem hype.", rUpd:"Atualizado toda semana pelo Hermes", rVisit:"Abrir ferramenta", rWeek:"Semana de"
   },
   es:{
+    aKicker:"Ya disponible",
+    aH2:"Mientras se graba el curso",
+    a1T:"Canción personalizada",
+    a1P:"Una canción hecha solo para alguien que amas: su nombre, tu historia, tus recuerdos.",
+    a1G:"Escuchar la demo →",
+    a2T:"Tu clon de IA",
+    a2P:"Tu rostro y tu voz grabando videos por ti, en español, inglés y portugués.",
+    a2G:"Ver cómo funciona →",
+    a3T:"IA para tu negocio",
+    a3P:"Agentes de IA, automatizaciones y sitios web que trabajan por tu negocio 24/7.",
+    a3G:"Ver servicios →",
     badge:"Muy pronto",
     h1:'El curso <span class="grad">Clone Digital</span> se está grabando.',
     lead:"Aprende a crear un clon digital realista de ti (rostro, voz y presencia) desde cero, incluso sin experiencia. Únete a la lista de espera y sé el primero en saber cuándo abre.",
@@ -290,6 +363,7 @@ function setLang(l){
     const v=d[el.dataset.i]; if(v==null) return;
     if(el.hasAttribute("data-html")) el.innerHTML=v; else el.textContent=v;
   });
+  document.querySelectorAll("[data-href-"+l+"]").forEach(a=>{a.href=a.getAttribute("data-href-"+l)});
   document.querySelectorAll("[data-i-ph]").forEach(el=>{el.placeholder=d[el.dataset.iPh]});
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l)));
   document.getElementById("langField").value=l;

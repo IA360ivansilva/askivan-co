@@ -150,6 +150,15 @@ footer a:hover{color:var(--accent)}
 }
 
 /* available now */
+.ex{position:relative;z-index:1;padding:0 0 56px}
+.ex h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;font-weight:800;margin:10px 0 8px}
+.ex-sub{color:var(--muted,#9aa3b2);margin:0 0 22px;font-size:15px}
+.ex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:760px}
+.ex-item{display:flex;flex-direction:column;gap:12px;padding:14px;border:1px solid var(--line-2);border-radius:var(--radius);background:var(--surface)}
+.ex-item video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000;display:block}
+.ex-item h3{margin:0;font-size:17px}
+.ex-item .btn{text-align:center;white-space:normal}
+@media (max-width:640px){.ex-grid{grid-template-columns:1fr}}
 .avail{position:relative;z-index:1;padding:8px 0 56px}
 .avail h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;font-weight:800;margin:10px 0 22px}
 .avail-kicker{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
@@ -231,7 +240,7 @@ footer a:hover{color:var(--accent)}
         <p data-i="a1P">A song made only for someone you love: their name, your story, your memories.</p>
         <span class="go" data-i="a1G">Listen to the demo →</span>
       </a>
-      <a class="avail-card" href="/services/" data-href-en="/services/" data-href-pt="/clone/" data-href-es="/services/">
+      <a class="avail-card" href="/clone-en/" data-href-en="/clone-en/" data-href-pt="/clone/" data-href-es="/clone-en/">
         <span class="ico" aria-hidden="true">🤖</span>
         <h3 data-i="a2T">Your AI clone</h3>
         <p data-i="a2P">Your face and your voice recording videos for you, in English, Portuguese and Spanish.</p>
@@ -243,6 +252,26 @@ footer a:hover{color:var(--accent)}
         <p data-i="a3P">AI agents, automation and websites that work for your business 24/7.</p>
         <span class="go" data-i="a3G">See services →</span>
       </a>
+    </div>
+  </div>
+</section>
+
+<section class="ex" id="examples" aria-labelledby="exH">
+  <div class="wrap">
+    <span class="avail-kicker" data-i="exKicker">Real examples</span>
+    <h2 id="exH" data-i="exH2">Watch what we've already made</h2>
+    <p class="ex-sub" data-i="exSub">Tap play to watch with sound. Like it? Message me on WhatsApp.</p>
+    <div class="ex-grid">
+      <div class="ex-item">
+        <video controls playsinline preload="none" src="/song/comercial.mp4" poster="/song/poster.jpg" data-src-en="/song/comercial.mp4" data-poster-en="/song/poster.jpg" data-src-pt="/musica/comercial.mp4" data-poster-pt="/musica/poster.jpg"></video>
+        <h3 data-i="ex1T">Personalized song</h3>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/19548600537?text=Hi%20Ivan%21%20I%20want%20a%20personalized%20song." data-href-en="https://wa.me/19548600537?text=Hi%20Ivan%21%20I%20want%20a%20personalized%20song." data-href-pt="https://wa.me/19548600537?text=Oi%20Ivan%21%20Quero%20uma%20m%C3%BAsica%20personalizada." data-href-es="https://wa.me/19548600537?text=Hi%20Ivan%21%20I%20want%20a%20personalized%20song." data-i="ex1B">Order my song on WhatsApp</a>
+      </div>
+      <div class="ex-item">
+        <video controls playsinline preload="none" src="/assets/videos/askivan-hero-avatar.mp4" poster="/assets/videos/askivan-hero-poster.jpg" data-src-en="/assets/videos/askivan-hero-avatar.mp4" data-poster-en="/assets/videos/askivan-hero-poster.jpg" data-src-pt="/clone/comercial.mp4" data-poster-pt="/clone/poster.jpg"></video>
+        <h3 data-i="ex2T">AI clone / avatar</h3>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/19548600537?text=Hi%20Ivan%21%20I%20want%20my%20AI%20clone." data-href-en="https://wa.me/19548600537?text=Hi%20Ivan%21%20I%20want%20my%20AI%20clone." data-href-pt="https://wa.me/19548600537?text=Oi%20Ivan%21%20Quero%20meu%20clone%20de%20IA." data-href-es="https://wa.me/19548600537?text=Hi%20Ivan%21%20I%20want%20my%20AI%20clone." data-i="ex2B">Get my AI clone on WhatsApp</a>
+      </div>
     </div>
   </div>
 </section>
@@ -282,6 +311,13 @@ const T = {
     a3T:"AI for your business",
     a3P:"AI agents, automation and websites that work for your business 24/7.",
     a3G:"See services →",
+    exKicker:"Real examples",
+    exH2:"Watch what we've already made",
+    exSub:"Tap play to watch with sound. Like it? Message me on WhatsApp.",
+    ex1T:"Personalized song",
+    ex1B:"Order my song on WhatsApp",
+    ex2T:"AI clone / avatar",
+    ex2B:"Get my AI clone on WhatsApp",
     badge:"Coming soon",
     h1:'The <span class="grad">Clone Digital</span> course is being recorded.',
     lead:"Learn to build a photorealistic digital clone of yourself (face, voice and presence) from zero, even with no experience. Join the waitlist and be the first to know when it opens.",
@@ -309,6 +345,13 @@ const T = {
     a3T:"IA para o seu negócio",
     a3P:"Agentes de IA, automações e sites que trabalham pelo seu negócio 24 horas.",
     a3G:"Ver serviços →",
+    exKicker:"Exemplos reais",
+    exH2:"Veja o que a gente já fez",
+    exSub:"Toque no ▶ para assistir com som. Gostou? Me chama no WhatsApp.",
+    ex1T:"Música personalizada",
+    ex1B:"Quero minha música no WhatsApp",
+    ex2T:"Clone de IA / avatar",
+    ex2B:"Quero meu clone no WhatsApp",
     badge:"Em breve",
     h1:'O curso <span class="grad">Clone Digital</span> está sendo gravado.',
     lead:"Aprenda a criar um clone digital realista de você (rosto, voz e presença) do zero, mesmo sem experiência. Entre na lista de espera e seja o primeiro a saber quando abrir.",
@@ -336,6 +379,13 @@ const T = {
     a3T:"IA para tu negocio",
     a3P:"Agentes de IA, automatizaciones y sitios web que trabajan por tu negocio 24/7.",
     a3G:"Ver servicios →",
+    exKicker:"Real examples",
+    exH2:"Watch what we've already made",
+    exSub:"Tap play to watch with sound. Like it? Message me on WhatsApp.",
+    ex1T:"Personalized song",
+    ex1B:"Order my song on WhatsApp",
+    ex2T:"AI clone / avatar",
+    ex2B:"Get my AI clone on WhatsApp",
     badge:"Muy pronto",
     h1:'El curso <span class="grad">Clone Digital</span> se está grabando.',
     lead:"Aprende a crear un clon digital realista de ti (rostro, voz y presencia) desde cero, incluso sin experiencia. Únete a la lista de espera y sé el primero en saber cuándo abre.",
@@ -364,6 +414,7 @@ function setLang(l){
     if(el.hasAttribute("data-html")) el.innerHTML=v; else el.textContent=v;
   });
   document.querySelectorAll("[data-href-"+l+"]").forEach(a=>{a.href=a.getAttribute("data-href-"+l)});
+  const vl=l==="pt"?"pt":"en";document.querySelectorAll("[data-src-"+vl+"]").forEach(v=>{const n=v.getAttribute("data-src-"+vl);if(v.getAttribute("src")!==n){v.pause();v.setAttribute("src",n);v.setAttribute("poster",v.getAttribute("data-poster-"+vl));v.load()}});
   document.querySelectorAll("[data-i-ph]").forEach(el=>{el.placeholder=d[el.dataset.iPh]});
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l)));
   document.getElementById("langField").value=l;

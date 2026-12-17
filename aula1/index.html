@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prompt Pack · Aula 1 · AskIvan</title>
+<meta name="description" content="Baixe grátis o Prompt Pack da Aula 1: 3 prompts para escrever o roteiro do seu primeiro vídeo com clone de IA. Português e English.">
+<meta name="theme-color" content="#08090c">
+<meta property="og:title" content="Prompt Pack grátis · Aula 1 · AskIvan">
+<meta property="og:description" content="3 prompts para o seu primeiro vídeo com clone de IA. Português e English.">
+<meta property="og:image" content="https://askivan.co/aula1/preview-pt.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0d11'/><text x='50' y='68' font-size='52' font-family='system-ui,sans-serif' font-weight='700' fill='%2338e8a8' text-anchor='middle'>A</text></svg>">
+<style>
+:root{
+  --bg:#08090c;--line:rgba(255,255,255,.09);--line-2:rgba(255,255,255,.16);
+  --surface:rgba(255,255,255,.035);--text:#f2f4f8;--muted:#9aa3b2;
+  --accent:#38e8a8;--accent-ink:#090D16;--accent-2:#6c8cff;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  min-height:100vh;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.6;letter-spacing:-.011em;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  display:flex;flex-direction:column;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(60rem 40rem at 78% -12%,rgba(56,232,168,.12),transparent 60%),
+    radial-gradient(50rem 36rem at 8% 4%,rgba(108,140,255,.10),transparent 62%);
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+
+header{padding:18px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.brand-mark{width:30px;height:30px;border-radius:9px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:800;font-size:16px}
+.langs{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:11px;background:var(--surface)}
+.langs button{font-size:12.5px;font-weight:600;padding:6px 10px;border-radius:8px;color:var(--muted)}
+.langs button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+
+main{flex:1;display:flex;align-items:center;padding:30px 0 60px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 13px;border:1px solid var(--line-2);border-radius:999px;background:var(--surface);color:#cfd6e2}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(32px,4.8vw,54px);line-height:1.07;letter-spacing:-.035em;font-weight:800;margin:20px 0 16px}
+.grad{background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(16px,1.6vw,18px);color:var(--muted);max-width:32em}
+
+.inside{margin-top:24px;display:grid;gap:9px;max-width:480px}
+.inside li{list-style:none;display:flex;gap:11px;align-items:flex-start;color:#d5dbe5;font-size:15px}
+.inside li::before{content:"";flex:none;margin-top:8px;width:7px;height:7px;border-radius:2px;background:var(--accent);transform:rotate(45deg)}
+
+form{margin-top:28px;display:flex;gap:10px;max-width:480px}
+input[type=email]{
+  flex:1;min-width:0;padding:15px 16px;border-radius:13px;border:1px solid var(--line-2);
+  background:rgba(255,255,255,.05);color:var(--text);font:inherit;font-size:15.5px;
+}
+input[type=email]::placeholder{color:#6f7888}
+input[type=email]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(56,232,168,.15)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 20px;border-radius:13px;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:15px;white-space:nowrap;transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px rgba(56,232,168,.6)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line-2)}
+.btn-ghost:hover{box-shadow:none;border-color:var(--accent)}
+.btn svg{width:17px;height:17px}
+.note{margin-top:11px;font-size:13px;color:#7c8594}
+.note a{text-decoration:underline;text-underline-offset:2px}
+
+.ready{display:none;margin-top:28px;max-width:480px}
+.ready .ok{padding:14px 16px;border-radius:13px;border:1px solid rgba(56,232,168,.35);background:rgba(56,232,168,.08);font-weight:600;margin-bottom:16px}
+.ready .row{display:flex;flex-wrap:wrap;gap:10px}
+body.is-ready form,body.is-ready .note{display:none}
+body.is-ready .ready{display:block}
+
+.stage{perspective:1100px;display:flex;justify-content:center}
+.sheet{
+  width:min(400px,100%);border-radius:14px;overflow:hidden;border:1px solid var(--line-2);background:#fff;
+  transform:rotateY(-10deg) rotateX(4deg);transition:transform .5s var(--ease);
+  box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 80px -20px rgba(56,232,168,.25);
+}
+.sheet img{display:block;width:100%;height:auto}
+
+footer{padding:22px 0 30px;color:#6f7888;font-size:12.5px;position:relative;z-index:1}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+footer a{text-decoration:underline;text-underline-offset:2px}
+
+@media (max-width:880px){
+  .hero{grid-template-columns:1fr;gap:38px}
+  .sheet{width:min(260px,70%);transform:rotate(-2deg)}
+  main{padding-top:6px}
+}
+@media (max-width:520px){
+  form{flex-direction:column}
+  .btn{width:100%}
+  .ready .row{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">A</span> AskIvan</a>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <span class="badge"><span class="dot"></span><span data-i="badge">Aula 1 · grátis</span></span>
+      <h1 data-i="h1" data-html>Pegue o <span class="grad">Prompt Pack</span> da Aula 1.</h1>
+      <p class="lead" data-i="lead">Os 3 prompts que eu uso para escrever o roteiro do primeiro vídeo com clone de IA. Copie, troque o que está entre colchetes e cole no HeyGen.</p>
+
+      <ul class="inside">
+        <li data-i="i1">Prompt 1: seu roteiro de apresentação de 30 segundos</li>
+        <li data-i="i2">Prompt 2: deixa o texto com o seu jeito de falar</li>
+        <li data-i="i3">Passo a passo no plano grátis do HeyGen e as 3 regras</li>
+      </ul>
+
+      <form action="https://formsubmit.co/ia360ivansilva@gmail.com" method="POST">
+        <label class="sr" for="email" data-i="label">Seu e-mail</label>
+        <input id="email" type="email" name="email" required autocomplete="email" placeholder="Seu melhor e-mail" data-i-ph="ph">
+        <input type="hidden" name="language" id="langField" value="pt">
+        <input type="hidden" name="source" value="Prompt Pack Aula 1">
+        <input type="hidden" name="_subject" id="subjField" value="AskIvan: Prompt Pack Aula 1 (PT)">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" id="nextField" value="https://askivan.co/aula1/?ok=1&lang=pt">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <button class="btn" type="submit" data-i="cta">Quero o Prompt Pack</button>
+      </form>
+      <p class="note"><span data-i="note">Sem spam. Só o aviso das próximas aulas grátis e do curso.</span> <a href="/privacy/" data-i="privacy">Privacidade</a></p>
+
+      <div class="ready" role="status">
+        <div class="ok" data-i="ok">Pronto! Seu Prompt Pack está aqui.</div>
+        <div class="row">
+          <a class="btn" id="dlMain" href="/aula1/AskIvan-Aula1-Prompt-Pack-PT.pdf" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            <span data-i="dl">Baixar em português</span>
+          </a>
+          <a class="btn btn-ghost" id="dlAlt" href="/aula1/AskIvan-Lesson1-Prompt-Pack-EN.pdf" download>
+            <span data-i="dlAlt">English version</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="sheet" id="sheet"><img id="preview" src="/aula1/preview-pt.jpg" width="935" height="1210" alt="Página 1 do Prompt Pack da Aula 1" data-i-alt="alt"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-i="ai">Material feito com ferramentas de IA e revisado por uma pessoa.</span>
+    <span>© AskIvan · <a href="/">askivan.co</a></span>
+  </div>
+</footer>
+
+<script>
+const T={
+  pt:{badge:"Aula 1 · grátis",h1:'Pegue o <span class="grad">Prompt Pack</span> da Aula 1.',
+    lead:"Os 3 prompts que eu uso para escrever o roteiro do primeiro vídeo com clone de IA. Copie, troque o que está entre colchetes e cole no HeyGen.",
+    i1:"Prompt 1: seu roteiro de apresentação de 30 segundos",i2:"Prompt 2: deixa o texto com o seu jeito de falar",i3:"Passo a passo no plano grátis do HeyGen e as 3 regras",
+    label:"Seu e-mail",ph:"Seu melhor e-mail",cta:"Quero o Prompt Pack",note:"Sem spam. Só o aviso das próximas aulas grátis e do curso.",privacy:"Privacidade",
+    ok:"Pronto! Seu Prompt Pack está aqui.",dl:"Baixar em português",dlAlt:"English version",alt:"Página 1 do Prompt Pack da Aula 1",
+    ai:"Material feito com ferramentas de IA e revisado por uma pessoa.",title:"Prompt Pack · Aula 1 · AskIvan",
+    subj:"AskIvan: Prompt Pack Aula 1 (PT)",main:"/aula1/AskIvan-Aula1-Prompt-Pack-PT.pdf",alt2:"/aula1/AskIvan-Lesson1-Prompt-Pack-EN.pdf",img:"/aula1/preview-pt.jpg",html:"pt-BR"},
+  en:{badge:"Lesson 1 · free",h1:'Get the Lesson 1 <span class="grad">Prompt Pack</span>.',
+    lead:"The 3 prompts I use to write the script for a first AI clone video. Copy them, fill in the brackets and paste the result into HeyGen.",
+    i1:"Prompt 1: your 30-second intro script",i2:"Prompt 2: make it sound like you talk",i3:"Step by step on HeyGen's free plan, plus the 3 rules",
+    label:"Your email",ph:"Your best email",cta:"Send me the pack",note:"No spam. Just a heads-up about the next free lessons and the course.",privacy:"Privacy",
+    ok:"Done! Your Prompt Pack is here.",dl:"Download in English",dlAlt:"Versão em português",alt:"Page 1 of the Lesson 1 Prompt Pack",
+    ai:"Made with AI tools and reviewed by a human.",title:"Prompt Pack · Lesson 1 · AskIvan",
+    subj:"AskIvan: Prompt Pack Lesson 1 (EN)",main:"/aula1/AskIvan-Lesson1-Prompt-Pack-EN.pdf",alt2:"/aula1/AskIvan-Aula1-Prompt-Pack-PT.pdf",img:"/aula1/preview-en.jpg",html:"en"}
+};
+const q=new URLSearchParams(location.search);
+function pick(){
+  const p=(q.get("lang")||"").toLowerCase();
+  if(T[p])return p;
+  try{const s=localStorage.getItem("askivan-lang");if(T[s])return s}catch(e){}
+  return (navigator.language||"").toLowerCase().startsWith("pt")?"pt":"en";
+}
+function setLang(l){
+  const t=T[l];document.documentElement.lang=t.html;document.title=t.title;
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=t[el.dataset.i];if(v==null)return;el.hasAttribute("data-html")?el.innerHTML=v:el.textContent=v});
+  document.querySelectorAll("[data-i-ph]").forEach(el=>el.placeholder=t[el.dataset.iPh]);
+  document.getElementById("preview").alt=t.alt;document.getElementById("preview").src=t.img;
+  document.getElementById("langField").value=l;document.getElementById("subjField").value=t.subj;
+  document.getElementById("nextField").value="https://askivan.co/aula1/?ok=1&lang="+l;
+  document.getElementById("dlMain").href=t.main;document.getElementById("dlAlt").href=t.alt2;
+  document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
+  try{localStorage.setItem("askivan-lang",l)}catch(e){}
+}
+document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+setLang(pick());
+if(q.get("ok")==="1")document.body.classList.add("is-ready");
+const sheet=document.getElementById("sheet");
+if(matchMedia("(hover:hover) and (min-width:881px)").matches&&!matchMedia("(prefers-reduced-motion:reduce)").matches){
+  document.addEventListener("mousemove",e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;sheet.style.transform=`rotateY(${-10+x*10}deg) rotateX(${4-y*8}deg)`});
+}
+</script>
+</body>
+</html>
